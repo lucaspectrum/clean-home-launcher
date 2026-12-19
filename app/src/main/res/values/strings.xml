@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Clean Home Launcher</string>
+
+    <!-- Long-press menu and settings: English. -->
+    <string name="menu_wallpaper">Wallpaper &amp; style</string>
+    <string name="menu_home_settings">Home settings</string>
+    <string name="settings_title">Home settings</string>
+    <!-- Element 4 -->
+    <string name="search_hint">Search Now</string>
+    <string name="search_with">Search \u201C%1$s\u201D with %2$s</string>
+    <string name="gallery_search">Search</string>
+    <string name="gallery_move_to">Move to</string>
+    <string name="gallery_app_info">App info</string>
+    <string name="row_empty">Choose apps for the dock in Home settings</string>
+    <string name="brightness_allow">Tap to allow brightness control</string>
+    <string name="music_allow">Music controls</string>
+    <string name="music_allow_detail">Tap to allow notification access</string>
+    <string name="music_none">No music playing</string>
+    <string name="wallet_title">Google Wallet</string>
+    <string name="finanzguru_title">Finanzguru</string>
+    <string name="pay_open">Tap to open</string>
+    <string name="pay_missing">Not installed</string>
+    <string name="agenda_alarm">Next alarm</string>
+    <string name="agenda_no_alarm">No alarm</string>
+    <string name="agenda_calendar">Calendar</string>
+    <string name="agenda_allow">Tap to allow</string>
+    <string name="agenda_event">Event</string>
+    <string name="agenda_no_event">No events</string>
+    <string name="agenda_next_days">next 14 days</string>
+    <string name="settings_section_row">Dock and pages</string>
+    <string name="settings_row_apps">Apps in the dock</string>
+    <string name="settings_icon_pack">Icon pack</string>
+    <string name="icon_pack_none">Own white icons</string>
+    <string name="picker_title">Apps in the dock (%1$d of %2$d)</string>
+    <string name="back">Back</string>
+    <string name="dock_preview_title">Preview</string>
+    <string name="dock_preview_hint">Press and hold an app to move it</string>
+    <string name="dock_preview_empty">Tick apps below to add them to the dock</string>
+    <string name="dock_search_hint">Search apps</string>
+    <string name="dock_all_apps">All apps</string>
+    <string name="picker_max">At most %1$d apps</string>
+    <!-- Settings page, reorganised -->
+    <string name="settings_clock_summary">Large time</string>
+    <string name="settings_date_summary">Date below the time</string>
+    <string name="settings_clock_style">Clock style</string>
+    <string name="settings_weekday_summary">\u201CToday is …\u201D</string>
+    <string name="settings_weather_summary">Condition and temperature</string>
+    <string name="settings_station_summary">Your current town and country</string>
+        <string name="settings_section_battery">Battery</string>
+    <string name="settings_battery_percent_summary">Percent beside the weather</string>
+    <string name="settings_battery_bar_summary">Turns blue while charging</string>
+    <string name="settings_row_apps_summary">%1$d of %2$d apps</string>
+    <string name="settings_section_permissions">Permissions</string>
+    <string name="perm_location">Location</string>
+    <string name="perm_brightness">Brightness control</string>
+    <string name="perm_music">Music controls</string>
+    <string name="perm_calendar">Calendar</string>
+    <string name="perm_allowed">Allowed</string>
+    <string name="perm_not_allowed">Not allowed</string>
+    <string name="settings_permissions_note">Location is used for the weather and the town name, brightness control for the brightness page, music controls (notification access) for the music page, the calendar for the next event. Tap to change.</string>
+    <string name="settings_section_about">About</string>
+    <string name="settings_version">Version</string>
+    <string name="settings_weather_source">Weather data</string>
+    <string name="settings_section_clock">Clock</string>
+    <string name="settings_clock">Clock</string>
+    <string name="settings_date">Date</string>
+    <string name="settings_section_weather">Weather</string>
+    <string name="settings_weekday">Weekday</string>
+    <string name="settings_weather">Weather</string>
+    <string name="settings_station">Location</string>
+    <string name="settings_battery_percent">Battery percent</string>
+    <string name="settings_battery_bar">Battery bar</string>
+    <!-- Weather source. -->
+    <string name="settings_source_note">wttr.in (data from WorldWeatherOnline), for the home screen, the gallery card and the weather page.</string>
+    <!-- Credit for the gallery's category symbols. -->
+    <string name="settings_symbols">Category symbols</string>
+    <string name="settings_symbols_note">Material Symbols by Google, Apache License 2.0 (apache.org/licenses/LICENSE-2.0).</string>
+    <!-- Weather widget in the gallery and weather page, English like the rest. -->
+    <string name="weather_title">Weather</string>
+    <string name="weather_loading">Weather is loading…</string>
+    <string name="weather_feels">Feels like %1$s°</string>
+    <string name="weather_high_low">H %1$s°  L %2$s°</string>
+    <string name="weather_rain_ahead">Rain %1$d%% · %2$.1f mm</string>
+    <string name="weather_dry_ahead">Dry for now</string>
+    <string name="weather_now">Now</string>
+    <string name="weather_source_note">Forecast: wttr.in (data from WorldWeatherOnline). Water level: PEGELONLINE, Wasserstraßen- und Schifffahrtsverwaltung des Bundes (WSV).</string>
+    <!-- More switches, settings reorganised -->
+    <string name="settings_seconds">Seconds</string>
+    <string name="settings_seconds_summary">Small seconds beside the time</string>
+    <string name="settings_wind">Wind</string>
+    <string name="settings_wind_summary">Speed and direction</string>
+    <string name="settings_rain">Rain</string>
+    <string name="settings_rain_summary">After the weather, in mm/h with up to three dots</string>
+    <string name="settings_humidity">Humidity</string>
+    <string name="settings_humidity_summary">After the wind, in percent</string>
+    <string name="settings_sun">Sunrise and sunset</string>
+    <string name="settings_sun_summary">Next sunset, after dusk the next sunrise</string>
+    <string name="settings_battery_decimals">Decimals</string>
+    <string name="settings_battery_decimals_summary">Two decimals while charging</string>
+    <string name="settings_dock">Dock</string>
+    <string name="settings_dock_summary">Row of apps; also by tapping the page dots</string>
+    <string name="settings_page_brightness">Brightness page</string>
+    <string name="settings_page_brightness_summary">Slider for the screen brightness</string>
+    <string name="settings_page_wallet">Money page</string>
+    <string name="settings_page_wallet_summary">Two apps side by side, chosen below</string>
+    <string name="settings_page_music">Music page</string>
+    <string name="settings_page_music_summary">What is playing, with controls</string>
+    <string name="settings_page_agenda">Alarm and event page</string>
+    <string name="settings_page_agenda_summary">Next alarm and next calendar event</string>
+    <string name="settings_pages_note">The search page is always there. Swipe left or right in the bottom block to reach the other pages.</string>
+    <string name="settings_section_gallery">App gallery</string>
+    <string name="settings_gallery_weather">Weather card</string>
+    <string name="settings_gallery_weather_summary">Forecast at the top of the gallery; tap for the weather page</string>
+    <string name="settings_forecast_source">Sources</string>
+    <!-- Settings for other people -->
+    <string name="settings_clock_24">24-hour clock</string>
+    <string name="settings_clock_24_summary">Off: 12-hour clock</string>
+    <string name="settings_date_format">Date format</string>
+    <string name="settings_page_left">Money page: left app</string>
+    <string name="settings_page_right">Money page: right app</string>
+    <string name="settings_choose_app">Choose an app</string>
+    <string name="settings_section_search">Search</string>
+    <string name="settings_engine1">Search engine</string>
+    <string name="settings_engine2">Second search engine</string>
+    <string name="settings_engine_none">None</string>
+    <string name="settings_engine_app">app installed</string>
+    <string name="settings_search_note">The first engine is shown under the app results; with a second one, swipe the row left or right to switch. All engines open in your browser or in their own app.</string>
+    <string name="settings_water_level">Water level</string>
+    <string name="settings_water_level_summary">Water level card on the weather page (German gauges, PEGELONLINE)</string>
+    <string name="settings_gauge">Gauge</string>
+    <string name="settings_gauge_loading">Loading gauges…</string>
+    <string name="settings_gauge_failed">Gauges could not be loaded</string>
+    <!-- Credits and licence -->
+    <string name="settings_licence">Licence</string>
+    <string name="settings_licence_note">MIT License · © 2026 Luca. Free to use, change and share.</string>
+    <string name="settings_source_code">Source code</string>
+    <string name="settings_source_code_url">github.com/lucaspectrum/clean-home-launcher</string>
+    <string name="settings_credits">Credits</string>
+    <string name="settings_credits_note">Made by Luca, developed with Claude Code by Anthropic. Weather: wttr.in (data from WorldWeatherOnline). Water level: PEGELONLINE (WSV). Category symbols: Material Symbols by Google (Apache License 2.0).</string>
+</resources>

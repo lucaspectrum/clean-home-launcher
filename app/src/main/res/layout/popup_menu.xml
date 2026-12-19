@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Long-press menu, dark, with rounded corners. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="260dp"
+    android:layout_height="wrap_content"
+    android:background="@drawable/popup_background"
+    android:elevation="8dp"
+    android:orientation="vertical"
+    android:paddingTop="8dp"
+    android:paddingBottom="8dp">
+
+    <TextView
+        android:id="@+id/menu_wallpaper"
+        style="@style/Fp6MenuItem"
+        android:drawableStart="@drawable/ic_palette"
+        android:text="@string/menu_wallpaper" />
+
+    <TextView
+        android:id="@+id/menu_settings"
+        style="@style/Fp6MenuItem"
+        android:drawableStart="@drawable/ic_settings"
+        android:text="@string/menu_home_settings" />
+</LinearLayout>
