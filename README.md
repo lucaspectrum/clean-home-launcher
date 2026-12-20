@@ -21,6 +21,14 @@ It started as a personal launcher for a Fairphone 6 and is now settable enough f
 **Settings**
 Every element can be switched on or off. The settings are ordered as the elements appear on the screen.
 
+## Wallpaper
+
+The launcher is designed for the wallpaper in [`wallpaper/mountain_peak_with_clouds.png`](wallpaper/mountain_peak_with_clouds.png) (3072 × 5504): a light sky at the top, a dark mountain peak and a band of clouds in the middle, and a dark lower part. The clock and weather sit on the light part, the dock, pages and search on the dark part.
+
+It works best with this picture, but any wallpaper with similar proportions works: light at the top, dark at the bottom, with a clear dividing line between them. Set it in Android with a long press on the home screen → *Wallpaper & style*.
+
+The picture was made with Google AI (it carries Google's C2PA content credentials).
+
 ## Requirements
 
 - Android 13 (API 33) or newer
@@ -62,6 +70,7 @@ The launcher works without any of them; each one only adds a feature. Location i
 - Water level: PEGELONLINE, Wasserstraßen- und Schifffahrtsverwaltung des Bundes (WSV)
 - Category symbols: [Material Symbols](https://fonts.google.com/icons) by Google, Apache License 2.0 (see `LICENSES/Apache-2.0.txt`)
 - All other icons are drawn for this project
+- Wallpaper: made with Google AI
 
 ## License
 
