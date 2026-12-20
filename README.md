@@ -65,4 +65,6 @@ The launcher works without any of them; each one only adds a feature. Location i
 
 ## License
 
-[MIT](LICENSE) © 2026 Luca. The Material Symbols files are under the Apache License 2.0.
+[MIT](LICENSE) © 2026 Luca.
+
+The category symbols in `app/src/main/res/drawable/ic_cat_*.xml` are Material Symbols by Google, licensed under the Apache License 2.0 (see [`LICENSES/Apache-2.0.txt`](LICENSES/Apache-2.0.txt)).
